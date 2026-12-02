@@ -162,6 +162,7 @@ nav {
 .stat-card i { font-size: 1.3rem; color: #38bdf8; width: 1.8rem; text-align: center; flex-shrink: 0; }
 .stat-card strong { font-size: 0.85rem; color: #f8fafc; }
 .stat-card p { font-size: 0.85rem; color: #94a3b8; }
+.stat-card .stat-sub { font-size: 0.75rem; color: #c084fc; margin-top: 0.1rem; }
 
 /* Social icons (44px minimum touch target) */
 .social-links-bar {
@@ -321,6 +322,42 @@ nav {
     border-radius: 6px;
 }
 
+.project-tags span.tag-featured {
+    background: rgba(168, 85, 247, 0.15);
+    border-color: rgba(168, 85, 247, 0.4);
+    color: #c084fc;
+    font-weight: 600;
+}
+
+/* Project spec rows: blue = AI part, purple = software part */
+.project-specs {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-bottom: 1.8rem;
+}
+
+.spec-row {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    border-left: 3px solid #38bdf8;
+    border-radius: 8px;
+    padding: 0.6rem 1rem;
+}
+
+.spec-row i { width: 1.4rem; text-align: center; color: #38bdf8; flex-shrink: 0; }
+.spec-row.software { border-left-color: #a855f7; }
+.spec-row.software i { color: #a855f7; }
+.spec-label { font-weight: 600; color: #f8fafc; font-size: 0.9rem; width: 80px; flex-shrink: 0; }
+.spec-value { color: #cbd5e1; font-size: 0.9rem; min-width: 0; overflow-wrap: anywhere; }
+.spec-value.todo { color: #7c8ba1; font-style: italic; }
+
+.project-links { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+.btn.is-disabled { opacity: 0.55; cursor: not-allowed; pointer-events: none; }
+
 /* Desktop: image beside text */
 @media (min-width: 769px) {
     .project-featured { flex-direction: row; }
@@ -424,4 +461,9 @@ footer {
     .nav-links { gap: 1rem; }
     .nav-links a { font-size: 0.85rem; }
     .project-title-large { font-size: 1.35rem; }
+    .spec-row { gap: 0.7rem; padding: 0.55rem 0.8rem; }
+    .spec-label { width: 70px; font-size: 0.85rem; }
+    .spec-value { font-size: 0.85rem; }
+    .project-links { flex-direction: column; }
+    .project-links .btn { width: 100%; justify-content: center; }
 }
