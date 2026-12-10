@@ -164,7 +164,8 @@ nav {
 .stat-card i { font-size: 1.3rem; color: #38bdf8; width: 1.8rem; text-align: center; flex-shrink: 0; }
 .stat-card strong { font-size: 0.85rem; color: #f8fafc; }
 .stat-card p { font-size: 0.85rem; color: #94a3b8; }
-.stat-card .stat-sub { font-size: 0.85rem; color: #94a3b8; margin-top: 0.1rem; }
+.stat-card-wide { grid-column: 1 / -1; }
+.stat-card-wide p { color: #cbd5e1; }
 
 /* Social icons (44px minimum touch target) */
 .social-links-bar {
