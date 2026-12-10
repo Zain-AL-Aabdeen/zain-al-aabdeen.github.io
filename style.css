@@ -454,6 +454,7 @@ footer {
     .quick-stats-grid { grid-template-columns: 1fr; text-align: left; }
     .social-links-bar, .hero-btns { justify-content: center; }
     .project-content { padding: 1.5rem; }
+    .project-mockup-img { max-width: 220px; }
     .github-banner { flex-direction: column; text-align: center; }
 }
 
@@ -462,21 +463,22 @@ footer {
 
     .skills-grid {
         display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 0.6rem;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0.5rem;
     }
     .skill-card {
-        justify-content: flex-start;
-        text-align: left;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
         white-space: normal;
-        line-height: 1.3;
-        padding: 0.7rem 0.8rem;
-        gap: 0.6rem;
-        min-height: 3.2rem;
+        overflow-wrap: anywhere;
+        line-height: 1.25;
+        padding: 0.65rem 0.4rem;
+        gap: 0.35rem;
+        min-height: 4.4rem;
+        font-size: 0.8rem;
     }
-    .skill-card i { width: 1.2rem; text-align: center; flex-shrink: 0; }
-    /* an odd last card in a group spans the full row instead of sitting alone */
-    .skills-grid .skill-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+    .skill-card i { font-size: 1.15rem; }
 }
 
 @media (max-width: 480px) {
@@ -486,7 +488,7 @@ footer {
     .hero-btns .btn { width: 100%; justify-content: center; }
     .contact-buttons-grid { flex-direction: column; width: 100%; }
     .contact-buttons-grid .btn { width: 100%; justify-content: center; }
-    .skill-card { font-size: 0.85rem; }
+
     .section-title { font-size: 1.5rem; }
     .nav-links { gap: 1rem; }
     .nav-links a { font-size: 0.85rem; }
